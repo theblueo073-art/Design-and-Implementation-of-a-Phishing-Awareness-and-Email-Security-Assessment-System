@@ -1,7 +1,5 @@
 # 4. Research: Common Phishing Techniques
 
-*Practical activity 1: Research common phishing techniques.*
-
 ## Overview
 Phishing is a form of social engineering in which an attacker impersonates a trusted
 entity to trick a victim into revealing sensitive information, clicking a malicious

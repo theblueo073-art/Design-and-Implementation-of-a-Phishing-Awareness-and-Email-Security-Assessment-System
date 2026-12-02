@@ -3,7 +3,7 @@
 ## Diagram
 
 ```markdown
-[![Simulation Architecture](architecture.png)](architecture.png)
+[Simulation Architecture](../docs/architecture.png)
 ```
 
 ## Suggested components to diagram

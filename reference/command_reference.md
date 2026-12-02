@@ -51,7 +51,3 @@ public DNS data by design.
 - Look at `Received-SPF`, `Authentication-Results`, and `Return-Path` headers to see
   how authentication was evaluated.
 - Screenshot and save into `evidence/spf_dkim_dmarc/`.
-
-## Screenshot naming convention
-`evidence/<category>/<NN>_<short-description>.png`, e.g.
-`evidence/scenarios/02_medium_scenario_email.png`
