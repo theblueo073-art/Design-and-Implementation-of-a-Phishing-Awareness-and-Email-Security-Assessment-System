@@ -1,0 +1,13 @@
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# GoPhish local database/config if accidentally placed in repo
+gophish.db
+config.json.bak
+
+# Anything marked local/private, and raw unredacted consent/participant data
+*.local
+evidence/consent/*_unredacted.*
