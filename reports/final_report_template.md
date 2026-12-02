@@ -5,7 +5,7 @@ Assessment System
 
 **Assessed by:** Onuabuchi Fidelis Igwe
 
-**Date:** 04/12/2026
+**Date:** 02/12/2026
 
 ---
 
@@ -100,9 +100,9 @@ and design rationale are documented in [View Scenario](../findings/scenario_desi
 
 | Scenario | Difficulty | Sent | Opened | Clicked | Submitted |
 |---|---|---|---|---|---|
-| 1 | Easy | 2 | 2 | 2 | 0 |
-| 2 | Medium | 2 | 2 | 2 | 0 |
-| 3 | Hard | 2 | 2 | 2 | 0 |
+| 1 | Easy | 3 | 3 | 3 | 0 |
+| 2 | Medium | 3 | 3 | 3 | 0 |
+| 3 | Hard | 3 | 3 | 3 | 0 |
 
 Both participants clicked the link in all three scenarios regardless of difficulty,
 producing a 100% click rate overall. This was unexpected, since Scenario 1 contained
